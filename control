@@ -1,0 +1,9 @@
+Package: com.miron302.vizscreen
+Name: VizScreen
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: cava-style 8-bit audio visualiser for the Home Screen and Lock Screen
+Maintainer: miron302
+Author: miron302
+Section: Tweaks
